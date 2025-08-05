@@ -107,7 +107,7 @@ export const AuthForm = () => {
     <div className="min-h-screen bg-[#001935] flex items-center justify-center px-4">
       <div className="bg-white rounded-lg p-8 max-w-md w-full">
         <div className="text-center mb-8">
-          <h1 className="text-4xl font-bold text-[#001935] mb-2">tumblr</h1>
+          <h1 className="text-4xl font-bold text-[#001935] mb-2">ambrosia</h1>
           <p className="text-gray-600">
             {isLogin ? 'Welcome back to your dashboard' : 'Join the conversation'}
           </p>
