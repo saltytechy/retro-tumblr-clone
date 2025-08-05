@@ -212,7 +212,7 @@ export const Header = ({ currentUser, onCreatePost }) => {
   return (
     <div className="bg-[#001935] border-b border-[#002a5c] px-4 py-3 flex items-center justify-between">
       <div className="flex items-center space-x-4">
-        <h1 className="text-white text-xl font-bold">tumblr</h1>
+        <h1 className="text-white text-xl font-bold">ambrosia</h1>
         <div className="flex space-x-2">
           <button
             onClick={() => onCreatePost('text')}
