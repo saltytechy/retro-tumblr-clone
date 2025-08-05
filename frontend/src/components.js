@@ -768,7 +768,7 @@ export const Dashboard = () => {
             <div className="space-y-0">
               {posts.length === 0 ? (
                 <div className="bg-white border border-gray-200 rounded p-8 text-center text-gray-500">
-                  <p className="text-xl mb-2">Welcome to Tumblr!</p>
+                  <p className="text-xl mb-2">Welcome to Ambrosia!</p>
                   <p>Start by creating your first post or following some users.</p>
                 </div>
               ) : (
