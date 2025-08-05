@@ -1,15 +1,17 @@
 import React from "react";
 import "./App.css";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-import { Dashboard } from "./components";
+import { AuthProvider, App as TumblrApp } from "./components";
 
 function App() {
   return (
     <div className="App">
       <BrowserRouter>
-        <Routes>
-          <Route path="/" element={<Dashboard />} />
-        </Routes>
+        <AuthProvider>
+          <Routes>
+            <Route path="/" element={<TumblrApp />} />
+          </Routes>
+        </AuthProvider>
       </BrowserRouter>
     </div>
   );
