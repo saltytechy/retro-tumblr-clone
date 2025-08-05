@@ -363,7 +363,7 @@ async def follow_user(username: str, current_user: User = Depends(get_current_us
 
 @api_router.get("/")
 async def root():
-    return {"message": "Tumblr 2010 API"}
+    return {"message": "Ambrosia 2010 API"}
 
 # Include the router in the main app
 app.include_router(api_router)
