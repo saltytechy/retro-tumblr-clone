@@ -268,7 +268,7 @@ export const Header = ({ currentUser, onCreatePost }) => {
       <div className="flex items-center space-x-4">
         <input
           type="text"
-          placeholder="Search Tumblr"
+          placeholder="Search Ambrosia"
           className="bg-[#002a5c] text-white placeholder-gray-400 px-3 py-1 rounded text-sm w-64"
         />
         <div className="flex items-center space-x-2">
